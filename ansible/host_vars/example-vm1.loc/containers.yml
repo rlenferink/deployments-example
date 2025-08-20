@@ -7,3 +7,10 @@ example_vm1__systemd_container_services:
     user: podman
     ports:
       - "8080:80"
+    volumes:
+      - /srv/nginx-example:/usr/share/nginx/html:ro
+    data_directories:
+      - /srv/nginx-example
+    additional_files_location: /srv/nginx-example
+    additional_files:
+      - source: index.html
