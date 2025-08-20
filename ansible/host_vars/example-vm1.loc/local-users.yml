@@ -1,0 +1,18 @@
+---
+
+example_vm1__local_users:
+  podman:
+    fullname: podman system user
+    system: true
+    lingering: true
+    podman: true
+    uid: 900
+    subordinate_ids:
+      uid: 65142784
+      gid: 65142784
+
+  root:
+    fullname: root
+    password: "Example01"     # TODO: Store this in Ansible vault
+    #authorized_keys:         # TODO: Put your own public key here
+    #  - "ssh-rsa somekey"

@@ -1,0 +1,87 @@
+---
+
+# Gather the facts only once
+- hosts: all
+  become: true
+
+# Execute the roles per (role) host group. This also defines the order of execution.
+- hosts: role_network
+  gather_facts: false
+  become: true
+  roles:
+    - role: linux-system-roles.network
+  tags:
+    - network
+
+- hosts: role_kernel_settings
+  gather_facts: false
+  become: true
+  roles:
+    - role: kernel_settings_pre
+    - role: linux-system-roles.kernel_settings
+  tags:
+    - kernel-settings
+
+- hosts: role_selinux
+  gather_facts: false
+  become: true
+  roles:
+    - role: linux-system-roles.selinux
+  tags:
+    - selinux
+
+- hosts: role_firewall
+  gather_facts: false
+  become: true
+  roles:
+    - role: linux-system-roles.firewall
+  tags:
+    - firewall
+
+- hosts: role_epel
+  gather_facts: false
+  become: true
+  roles:
+    - role: rlenferink.epel_repo
+  tags:
+    - epel-repo
+
+- hosts: role_local_users
+  gather_facts: false
+  become: true
+  roles:
+    - role: rlenferink.local_users
+  tags:
+    - local-users
+
+- hosts: role_systemd
+  gather_facts: false
+  become: true
+  roles:
+    - role: rlenferink.systemd
+  tags:
+    - systemd
+
+- hosts: role_podman
+  gather_facts: false
+  become: true
+  roles:
+    - role: rlenferink.podman
+  tags:
+    - podman
+
+- hosts: role_extra_packages
+  gather_facts: false
+  become: true
+  roles:
+    - role: rlenferink.extra_packages
+  tags:
+    - extra-packages
+
+- hosts: role_cron
+  gather_facts: false
+  become: true
+  roles:
+    - role: rlenferink.cron
+  tags:
+    - cron

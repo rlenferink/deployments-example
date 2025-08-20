@@ -1,0 +1,7 @@
+---
+
+# Always install the following packages on all nodes
+all__extra_packages:
+  - tar
+  - unzip
+  - vim

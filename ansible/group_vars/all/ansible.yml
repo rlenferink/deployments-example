@@ -1,0 +1,4 @@
+---
+
+# TODO: Enable this if you want to use a custom private key for connecting
+#ansible_ssh_private_key_file: ~/.ssh/id_rsa_ansible

@@ -1,0 +1,5 @@
+---
+
+podman__kernel_settings_sysctl:
+  - name: user.max_user_namespaces
+    value: 30554 # Rocky Linux 9 default

@@ -1,0 +1,15 @@
+---
+network_provider: nm
+network_allow_restart: true
+
+main_network_interface: "ens18"  # TODO: This must match with your own VM interface
+
+network_connections:
+  - name: "{{ main_network_interface }}"
+    interface_name: "{{ main_network_interface }}"
+    type: ethernet
+    autoconnect: true
+    state: up
+    ip:
+      dhcp4: true
+      ipv6_disabled: true

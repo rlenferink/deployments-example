@@ -1,0 +1,4 @@
+---
+# Enable SELinux by default
+selinux_policy: targeted
+selinux_state: enforcing

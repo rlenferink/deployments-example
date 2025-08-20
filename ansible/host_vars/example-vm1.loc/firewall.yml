@@ -1,0 +1,24 @@
+---
+# Verify existing config with e.g.
+#   firewall-cmd --list-all
+
+firewall:
+  # Wipe existing config and replace with the config defined below.
+  - previous: replaced
+
+  # For some reason the cockpit and dhcpv6-client are enabled by default.
+  # Explicitly disable them.
+  - service:
+      - cockpit
+      - dhcpv6-client
+    state: disabled
+
+  # Only allow the ports below.
+  - zone: public
+    state: enabled
+    permanent: true
+    interface: "{{ main_network_interface }}"
+    services:
+      - ssh
+    port:
+      - '8080/tcp'    # Nginx example service

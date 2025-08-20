@@ -1,0 +1,9 @@
+---
+
+example_vm1__systemd_container_services:
+  # Example Nginx container
+  - name: nginx-example
+    image: docker.io/library/nginx:1.29.1
+    user: podman
+    ports:
+      - "8080:80"

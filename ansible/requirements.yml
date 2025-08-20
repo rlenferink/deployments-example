@@ -1,0 +1,52 @@
+---
+collections:
+  - name: ansible.posix
+    version: 1.5.4
+
+  - name: community.general
+    version: 10.2.0
+
+# Use e.g. the following URL to compare changes when updating:
+#   https://github.com/linux-system-roles/network/compare/586b0ec12053415cbc317aaee43ba19d2bdb0a1c...main
+roles:
+  # Useful roles for system bootstrapping
+  - name:  rlenferink.cron
+    src: https://github.com/rlenferink/ansible-role-cron
+    version: caa2d3a888722786bc8e905ff3439adfed598f9c
+
+  - name:  rlenferink.epel_repo
+    src: https://github.com/rlenferink/ansible-role-epel-repo
+    version: dbfa7099db45c8d81fc8d0f6f10cf531b93c5c08
+
+  - name:  rlenferink.extra_packages
+    src: https://github.com/rlenferink/ansible-role-extra-packages
+    version: d7bc9f8e8933bfddb245985be6e8eb57b94cf3dc
+
+  - name:  rlenferink.local_users
+    src: https://github.com/rlenferink/ansible-role-local-users
+    version: 6a2cffb8a6495a99dc89ed81395dc69b28dae776
+
+  - name:  rlenferink.podman
+    src: https://github.com/rlenferink/ansible-role-podman
+    version: 5c8f791cffe4a03f9a93980c3869eec6ab939382
+
+  - name:  rlenferink.systemd
+    src: https://github.com/rlenferink/ansible-role-systemd
+    version: ba7df9274d33f68a0777d57fa9f44f8982e45c21
+
+  # The linux-system-roles are the upstream roles for the RedHat supported rhel-system-roles package
+  - name:  linux-system-roles.firewall
+    src: https://github.com/linux-system-roles/firewall
+    version: 86f55b997ff1897763a6b1ebd2f27c8988cb0e3c
+
+  - name:  linux-system-roles.kernel_settings
+    src: https://github.com/linux-system-roles/kernel_settings
+    version: 245f9de5e5af8c736f43983babe6fdb52da3d99e
+
+  - name:  linux-system-roles.network
+    src: https://github.com/linux-system-roles/network
+    version: c8e10ac8fe9ba1baf532dae669d7b8cb0c7092ea
+
+  - name:  linux-system-roles.selinux
+    src: https://github.com/linux-system-roles/selinux
+    version: cfa0601f1cc8f48608cba803ed2446e65c0f994f

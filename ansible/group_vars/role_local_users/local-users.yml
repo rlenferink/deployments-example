@@ -1,0 +1,4 @@
+---
+
+_local_users_default: "{{ local_users | default({}) }}"
+_local_users: "{{ lookup('community.general.merge_variables', '__local_users', init=_local_users_default, pattern_type='suffix') }}"

@@ -1,0 +1,4 @@
+---
+
+example_vm1__extra_packages:
+  - htop

@@ -1,0 +1,14 @@
+# Temporary files
+*~*
+*.swp
+
+# IDE generated
+*.iml
+.idea/
+
+# Python generated files
+__pycache__
+*.pyc
+
+# Ansible Vault password
+vault-password

@@ -1,0 +1,11 @@
+---
+
+example_vm1__cron_jobs:
+  - name: cleanup-stale-podman-images
+    state: present
+    job: podman image prune --all --force
+    user: podman
+    group: podman
+    schedule: # Execute every day at 05:00
+      hour: "5"
+      minute: "0"

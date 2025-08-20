@@ -1,0 +1,5 @@
+---
+
+- name: Merge sysctl kernel settings
+  ansible.builtin.set_fact:
+    kernel_settings_sysctl: "{{ lookup('community.general.merge_variables', '__kernel_settings_sysctl', initial_value=[], pattern_type='suffix') }}"

@@ -1,0 +1,7 @@
+---
+
+# Remap the local-users input to usable input for the systemd role
+_systemd_users_query: "[?key!=`root`].{key: key, value: { lingering: value.lingering || `false` } }"
+
+# Use the defined local users as input for the systemd users
+local_users__systemd_users: "{{ _local_users | dict2items | community.general.json_query(_systemd_users_query) | items2dict }}"

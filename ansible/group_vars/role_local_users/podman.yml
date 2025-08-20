@@ -1,0 +1,4 @@
+---
+
+# Use the defined local users as podman_users input
+local_users__podman_users: "{{ _local_users | dict2items | community.general.json_query('[?value.podman].key') }}"
