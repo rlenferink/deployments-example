@@ -12,7 +12,7 @@ roles:
   # Useful roles for system bootstrapping
   - name:  rlenferink.cron
     src: https://github.com/rlenferink/ansible-role-cron
-    version: caa2d3a888722786bc8e905ff3439adfed598f9c
+    version: 703e2d6bfb6cc65b03ddfd7e23ce9c17ef6daa59
 
   - name:  rlenferink.epel_repo
     src: https://github.com/rlenferink/ansible-role-epel-repo
